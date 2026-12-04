@@ -1,3 +1,16 @@
+# Archived
+
+This repo has been archived due to it being rather useless against actual adversaries.
+
+For more info, you can read this article about [Defense against AI-guided Traffic Analysis (DAITA) on the topic](https://mullvad.net/en/blog/introducing-defense-against-ai-guided-traffic-analysis-daita)).
+
+Furthermore, an adversary can easily differentiate between an actual browser and requests made by the Python library used here. This is due to, for example, it only supporting HTTP/1.1, only requesting the HTML of the site itself, its sent headers, and much more.
+
+With anti-scraping technologies also being deployed more and more, the project becomes fundamentally more useless. Especially considering that Noisy likely also contributes to decreasing one's IP reputation, which in turn hurts the user's overall web experience.
+
+There are many things I would've wished to improve, but sadly, the program is broken from its core.
+
+---
 
 # Noisy
 
